@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Subjective tinnitus severity correlates with objective changes in human auditory cortex as measured by functional near-infrared spectroscopy",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of human auditory cortex from participants with subjective tinnitus and matched controls. The dataset supports investigation of whether subjective tinnitus severity relates to objective hemodynamic changes in auditory cortex. Data were acquired with a NIRx NIRSport2 system and organized in BIDS format.",
-  "methods_description": "fNIRS data were acquired over the auditory cortex using a NIRx NIRSport2 system in tinnitus (experimental) and control participants. Group membership is recorded in participants.tsv.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of human auditory cortex from participants with subjective tinnitus and from control participants. The dataset supports investigation of how subjective tinnitus severity relates to objective hemodynamic changes in auditory cortex. Data were acquired with a NIRx NIRSport2 system and are organized in BIDS format.",
+  "methods_description": "fNIRS data were recorded over the auditory cortex using a NIRx NIRSport2 system in participants with subjective tinnitus (experimental group) and controls.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -15,9 +15,6 @@
     "Gregory J. Basura": {}
   },
   "keywords": [
-    {
-      "term": "functional near-infrared spectroscopy"
-    },
     {
       "term": "fNIRS"
     },
@@ -32,7 +29,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
     },
     {
-      "term": "tinnitus severity"
+      "term": "Near-infrared spectroscopy"
+    },
+    {
+      "term": "hemodynamics"
     }
   ],
   "related_identifiers": [
@@ -64,8 +64,7 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "4740f077fd18f81ca67c23f7614e659efdc913e1db8e5399e97850326540bd55"
+  "source_hash": "68823ccb749cbe4512af95401f720c0a1441ca0cbdab2fd2626a8805eb6ea58b"
 }
